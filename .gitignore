@@ -1,0 +1,12 @@
+server.env
+*.env
+!server.env.example
+data/*
+!data/en/
+models/
+LLMGeneration/
+*.log
+*.joblib
+__pycache__/
+*.pyc
+.venv/
